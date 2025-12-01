@@ -1,0 +1,10 @@
+From geonames.org
+
+- Georgia State University 33.75357, -84.3859
+- Georgia Tech 33.77233, -84.39456
+- Clark Atlanta University 33.74898, -84.41239
+- Spelman College 33.74507, -84.41134
+- Morehouse College 33.7462, -84.41512
+- Savannah College of Art and Design 32.07298, -81.09386
+
+Use a 1-mile radius around the school to get the crime data.
